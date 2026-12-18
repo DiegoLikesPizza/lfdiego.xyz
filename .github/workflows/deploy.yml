@@ -1,7 +1,7 @@
 name: Deploy to production
 
 # Deploys lfdiego.xyz on every push to main (and on-demand).
-# The build + publish happens on the Hetzner server via /srv/websites/lfdiego.xyz/deploy.sh.
+# The build + publish happens on the Oracle server via /srv/websites/lfdiego.xyz/deploy.sh.
 # This job only opens an SSH connection; the deploy key is locked to that one
 # script with a forced command, so it can do nothing else.
 
@@ -25,7 +25,7 @@ jobs:
       - name: Run server deploy over SSH
         env:
           DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
-          SERVER: 5.75.165.180
+          SERVER: 130.61.85.56
         run: |
           set -euo pipefail
           if [ -z "${DEPLOY_SSH_KEY:-}" ]; then
