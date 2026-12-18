@@ -32,10 +32,10 @@ export default function DatenschutzPage() {
 
       <H2>2. Hosting</H2>
       <p>
-        Die Website und alle Anwendungen laufen auf einem Server der <strong>Hetzner Online GmbH</strong>, Industriestr. 25, 91710
-        Gunzenhausen, in einem Rechenzentrum in Nürnberg. Hetzner verarbeitet die Daten ausschließlich in meinem Auftrag
-        (Auftragsverarbeitung nach Art. 28 DSGVO). Rechtsgrundlage ist mein berechtigtes Interesse an einem sicheren und zuverlässigen
-        Betrieb (Art. 6 Abs. 1 lit. f DSGVO).
+        Die Website und alle Anwendungen laufen auf einem Server in der Oracle Cloud (Oracle Cloud Infrastructure) der{" "}
+        <strong>Oracle Deutschland B.V. &amp; Co. KG</strong>, Riesstraße 25, 80992 München, in einem Rechenzentrum in Frankfurt am
+        Main. Oracle verarbeitet die Daten ausschließlich in meinem Auftrag (Auftragsverarbeitung nach Art. 28 DSGVO). Rechtsgrundlage
+        ist mein berechtigtes Interesse an einem sicheren und zuverlässigen Betrieb (Art. 6 Abs. 1 lit. f DSGVO).
       </p>
 
       <H2>3. Cloudflare (Auslieferung und Schutz)</H2>

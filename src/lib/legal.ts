@@ -8,4 +8,4 @@ export const OPERATOR = {
 } as const;
 
 /** Date the legal texts were last brought up to date (shown on both pages). */
-export const LEGAL_UPDATED = "7. Oktober 2026";
+export const LEGAL_UPDATED = "18. Dezember 2026";
